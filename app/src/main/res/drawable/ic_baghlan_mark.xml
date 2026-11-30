@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Emerald Shield / Rounded Wallet Container -->
+    <path
+        android:fillColor="#0B6E4F"
+        android:pathData="M24,14 H72 C77.52,14 82,18.48 82,24 V72 C82,77.52 77.52,82 72,82 H24 C18.48,82 14,77.52 14,72 V24 C14,18.48 18.48,14 24,14 Z" />
+    <!-- Subtle inner bridge arch in white (stylized Persian ب + bridge) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M27,54 C27,65 36,70 48,70 C60,70 69,65 69,54 V46 H27" />
+    <!-- Gold upward transfer arrow & growth leaf tip -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A227"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M34,37 L48,23 L62,37 M48,23 V50" />
+    <!-- Gold dot accent (Persian ب diacritic) -->
+    <path
+        android:fillColor="#C9A227"
+        android:pathData="M48,74.5 a3.5,3.5 0 1,0 0.01,0 Z" />
+</vector>

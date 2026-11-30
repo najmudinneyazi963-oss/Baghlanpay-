@@ -1,0 +1,6 @@
+{
+  "name": "Baghlan Pay",
+  "description": "بغلان پی — کیف پول چندارزی، حواله سریع، خدمات دیجیتال و پنل نمایندگان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
